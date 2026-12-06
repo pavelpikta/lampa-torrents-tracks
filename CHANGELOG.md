@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.1.23](https://github.com/pavelpikta/lampa-torrents-tracks/compare/v2.1.22...v2.1.23) (2026-12-06)
+
+### CI/CD
+
+* **deps:** bump anchore/sbom-action from 0.24.3 to 0.24.4 ([#122](https://github.com/pavelpikta/lampa-torrents-tracks/issues/122)) ([120b2a7](https://github.com/pavelpikta/lampa-torrents-tracks/commit/120b2a7757c1ae221feaece6ea42a67073b89665))
+
 ## [2.1.22](https://github.com/pavelpikta/lampa-torrents-tracks/compare/v2.1.21...v2.1.22) (2026-11-15)
 
 ### CI/CD
