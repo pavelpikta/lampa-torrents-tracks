@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.1.24](https://github.com/pavelpikta/lampa-torrents-tracks/compare/v2.1.23...v2.1.24) (2026-12-13)
+
+### CI/CD
+
+* **deps:** bump actions/setup-node from 7.1.0 to 7.2.0 ([#123](https://github.com/pavelpikta/lampa-torrents-tracks/issues/123)) ([1bfcc35](https://github.com/pavelpikta/lampa-torrents-tracks/commit/1bfcc35aa50a0f07fbe334b64be6f46c023ef800))
+
 ## [2.1.23](https://github.com/pavelpikta/lampa-torrents-tracks/compare/v2.1.22...v2.1.23) (2026-12-06)
 
 ### CI/CD
